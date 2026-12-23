@@ -1,36 +1,86 @@
-# Hi, I'm Adebesin Christiana Oluwaseyi&#x20;
+# Hi, I'm Adebesin Christiana Oluwaseyi 👋
 
-### Aspiring Data Analyst | Turning Data into Meaningful Insights
+### Aspiring Data Analyst | Microsoft Excel | SQL | Power BI
 
-Welcome to my GitHub profile!
+Welcome to my GitHub portfolio!
 
-I'm an aspiring Data Analyst with a background in Mass Communication and experience in data entry, data management, and information organisation.
+I'm an aspiring Data Analyst passionate about transforming raw data into meaningful insights that support better business decisions.
 
-I'm interested in using data to uncover patterns, identify trends, and generate insights that support informed decision-making. I enjoy exploring datasets, cleaning and organising data, and presenting findings through meaningful reports and visualisations.
+I enjoy working with data to identify patterns, explore trends, solve analytical problems, and communicate findings through clear reports and interactive dashboards.
 
-I'm continuously building my analytical skills through hands-on projects and practical experience.
+My goal is to develop practical analytical solutions that help organisations understand their data and make informed decisions.
+
+---
 
 ## 🛠️ Technical Skills
 
-- **Microsoft Excel:** Data cleaning, data analysis, formulas, pivot tables, and dashboard development.
-- **SQL:** Database querying, data extraction, and data exploration.
-- **Power BI:** Data transformation, interactive dashboards, and data visualisation.
+| Tool | Skills |
+|---|---|
+| **Microsoft Excel** | Data cleaning, formulas, data analysis, PivotTables, dashboards and visualisation |
+| **SQL** | Data querying, filtering, aggregation, joins and data exploration |
+| **Power BI** | Data transformation, data modelling, DAX and interactive dashboards |
 
-## 📂 Projects
+### Core Analytical Skills
+- Data cleaning and preparation
+- Exploratory Data Analysis (EDA)
+- Data visualisation
+- Business intelligence
+- Reporting and analytical storytelling
+- Problem-solving and critical thinking
 
-I use practical projects to demonstrate my ability to work with data, solve analytical problems, and communicate findings.
+---
 
-Explore my repositories to see my projects and analytical work.
+## 📊 Data Analytics Projects
 
-## 📚 Currently Learning
+I work on practical projects to strengthen my analytical skills and demonstrate how data can be used to solve real-world business problems.
 
-- Improving my SQL querying skills.
-- Developing interactive dashboards.
-- Strengthening my data analysis and storytelling abilities.
+### 1. Electronic Products Analysis
+**Focus:** Product data, pricing, inventory and stock analysis.
 
-## 🤝 Connect With Me
+**Tool:** Microsoft Excel
 
-- **LinkedIn:** [Christiana Temilade](https://www.linkedin.com/in/christina-temilade)
-- **Email:** [adegbesin01@gmail.com](mailto\:adegbesin01@gmail.com)
+[View Project](./Electronic%20Products.xlsx)
 
-I'm open to learning opportunities, collaborations, and entry-level Data Analyst opportunities.
+### 2. Renewable Energy Executive Dashboard
+**Focus:** Renewable energy data analysis and executive-level dashboard reporting.
+
+**Tool:** Microsoft Excel
+
+[View Project](./Renewable%20Energy%20Executive%20Dashboard.xlsx)
+
+### 3. Dirty Cafe Sales Analysis
+**Focus:** Sales data exploration, data preparation and business performance analysis.
+
+**Tool:** Microsoft Excel
+
+[View Project](./Copy%20of%20dirty_cafe_sales%201.xlsx)
+
+---
+
+## 🌱 Currently Developing
+
+- Advanced SQL querying and database management.
+- Advanced Excel analytical techniques.
+- Power BI dashboard development and DAX.
+- Data storytelling and business intelligence.
+- Practical skills through hands-on analytical projects.
+
+---
+
+## 🎯 Career Objective
+
+I am working towards becoming a skilled Data Analyst, using analytical thinking, technical tools and business understanding to transform data into actionable insights.
+
+I welcome opportunities to learn, collaborate, contribute to projects and grow within the data analytics field.
+
+---
+
+## 🤝 Let's Connect
+
+- **GitHub:** [Explore my projects](https://github.com/adegbesin01-cyber)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/christina-temilade)
+- **Email:** adegbesin01@gmail.com
+
+---
+
+*Thank you for visiting my portfolio. Feel free to explore my projects and follow my learning journey!* 🚀
